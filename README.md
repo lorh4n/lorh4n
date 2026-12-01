@@ -4,6 +4,8 @@
 
 [lorhan.com.br](https://www.lorhan.com.br) · [gabriel@lorhan.com.br](mailto:gabriel@lorhan.com.br)
 
+<!-- version: 002 -->
+
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats/languages-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/stats/languages-light-mobile.svg">
